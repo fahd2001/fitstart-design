@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Icône d'application Fitstart">
+  <rect width="120" height="120" rx="27" fill="#111418"/>
+  <g transform="translate(16 9) scale(.735)">
+    <path d="M25 80 C17 44 21 16 42 16 H78 C99 16 103 44 95 80" fill="none" stroke="#F2F4F1" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 52 C86 52 102 72 102 96 C102 112 96 122 88 130 H32 C24 122 18 112 18 96 C18 72 34 52 60 52 Z" fill="#F2F4F1"/>
+    <path d="M40 116 C38 92 56 76 84 72 C86 98 68 116 40 116 Z" fill="#FF5A1F"/>
+  </g>
+</svg>
