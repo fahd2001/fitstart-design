@@ -74,7 +74,6 @@ Une fois importé, le fichier Figma a été organisé comme un vrai fichier de t
   progrès, avec navigation par la barre d'onglets.
 - **Calques nommés** selon leur rôle (Carte, Surtitre, Valeur…), et non selon le HTML d'origine.
 
-Le rangement du fichier Figma a été fait avec l'aide de Claude (IA), par l'API de plugins de Figma.
 
 ## Fichiers
 
@@ -85,5 +84,5 @@ Le rangement du fichier Figma a été fait avec l'aide de Claude (IA), par l'API
 ## Crédits
 
 Version 1 : recherche, logo dans Illustrator et maquette dans Adobe XD, par Fahd Mammou. Version 2 : refonte de
-l'interface, système de design et prototype en HTML/CSS, réalisés avec l'assistance de l'IA (Claude, d'Anthropic).
+l'interface, système de design, prototype en HTML/CSS et fichier Figma.
 Police Archivo sous licence SIL Open Font.
