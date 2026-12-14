@@ -1,4 +1,4 @@
-# Fitstart — Étude de cas UI/UX d'une application de fitness
+# Fitstart : Étude de cas UI/UX d'une application de fitness
 
 Conception de **Fitstart**, une application de fitness pour les débutants qui ne savent pas par où commencer :
 recherche, parcours, prototype interactif, système de design et identité visuelle.
