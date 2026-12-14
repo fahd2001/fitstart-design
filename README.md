@@ -59,6 +59,12 @@ La version 1 réunissait déjà la nutrition (la feuille) et l'entraînement (l'
 garde l'idée et retire le bodybuilder : il disparaissait sous 32 px, et sa silhouette très musclée pouvait intimider
 des débutants. Deux formes suffisent maintenant, lisibles jusqu'à 16 px en icône d'application.
 
+## Importer dans Figma
+
+La page [`figma.html`](https://fahd2001.github.io/fitstart-design/figma.html) présente les cinq écrans en cadres de
+390 × 844, avec le système de design et le logo. Pour l'ouvrir dans Figma en calques modifiables : plugin
+**html.to.design** → onglet « URL » → coller `https://fahd2001.github.io/fitstart-design/figma.html` → largeur 2400 px.
+
 ## Fichiers
 
 - `case-study/` : l'étude de cas et le prototype (HTML, CSS et JavaScript, sans dépendance)
