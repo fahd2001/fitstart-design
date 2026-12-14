@@ -65,6 +65,17 @@ La page [`figma.html`](https://fahd2001.github.io/fitstart-design/figma.html) pr
 390 × 844, avec le système de design et le logo. Pour l'ouvrir dans Figma en calques modifiables : plugin
 **html.to.design** → onglet « URL » → coller `https://fahd2001.github.io/fitstart-design/figma.html` → largeur 2400 px.
 
+Une fois importé, le fichier Figma a été organisé comme un vrai fichier de travail :
+
+- **Composants et variantes** : Bouton (principal, secondaire), Série (faite, en cours, à faire), Anneau de progression,
+  Barre de navigation (une variante par onglet actif). Les écrans utilisent des instances de ces composants.
+- **Styles** : la palette nommée (Fonte, Papier, Effort, Feuille, Élan…) et une échelle de 13 styles de texte.
+- **Prototype** : flux « Parcours débutant » au format iPhone 14, du questionnaire à l'accueil, à la séance et aux
+  progrès, avec navigation par la barre d'onglets.
+- **Calques nommés** selon leur rôle (Carte, Surtitre, Valeur…), et non selon le HTML d'origine.
+
+Le rangement du fichier Figma a été fait avec l'aide de Claude (IA), par l'API de plugins de Figma.
+
 ## Fichiers
 
 - `case-study/` : l'étude de cas et le prototype (HTML, CSS et JavaScript, sans dépendance)
